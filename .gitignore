@@ -1,0 +1,12 @@
+#Dateien
+Protoyp/yolov8n.pt
+Prototyp/ImageRecognition/reference_door.jpg
+
+#Ordner
+Prototyp/ImageRecognition/__pycache__/
+Prototyp/ImageRecognition/Pictures/
+Prototyp/live_data/metrics/
+Prototyp/live_data/raw/
+Prototyp/models/
+
+#Dateitypen
